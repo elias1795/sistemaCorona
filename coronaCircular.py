@@ -10,3 +10,5 @@ perimetro = 2 * 3.14 * (radio_ma + radio_me)
 print("Resultados")
 print("Area: ", area.__round__(2))
 print("Perimetro: ", perimetro.__round__(2))
+
+print()
